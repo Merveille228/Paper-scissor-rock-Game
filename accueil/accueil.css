@@ -1,0 +1,89 @@
+*{
+  margin: 0px;
+  padding: 0px;
+ 
+}
+body{
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+}
+
+.background{
+  /*margin-top: 110px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 102px));
+  gap: 1px;
+  width: 100vw;*/
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.case{
+  flex-grow: 1;
+  flex-basis: 200;
+  border: 1px solid;
+  background-color: beige;
+  width: 100px;
+  height: 100px;
+  transition: background-color 3s;
+}
+.case:hover{
+  background-color: rgb(105, 238, 160);
+  transition: background-color 0.1s;
+}
+
+.btn_jouer{
+  font-size: 3em;
+  align-items: center;
+  border-radius: 30px;
+  width: 20%;
+  height: 12%;
+  background-color: #4CAF50;
+  padding: 15px;
+  margin-top: 15%;
+  padding-top: 0%;
+  text-align: center;
+  box-shadow: 0 0 20px 10px #76a164;
+}
+.btn_jouer:hover{
+  background-color: #388E3C;
+  
+}
+
+.btn_jouer a{
+  text-decoration: none;
+  color: #000;
+  position: absolute;
+  margin-left: -80px;
+  font-family: "comic sans Ms";
+}
+.btn_jouer:active{
+  background-color: #50a12e;
+}
+.section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  margin: 0;
+  width: 70%;
+  background-color: #D2B48C;
+  border-radius: 25px;
+  margin-top: 60px;
+  user-select: none;
+  cursor: pointer;
+  box-shadow: 0 0 20px 20px #a18156;
+  position: absolute;
+}
+.text{
+  position: absolute;
+  margin-bottom: 10%;
+  font-size: 2em;
+  text-align: center;
+  width: 70%;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  color: #5D4037;
+}

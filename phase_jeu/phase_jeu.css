@@ -1,0 +1,70 @@
+*{
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+body{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: beige;
+}
+.jeu_p{
+  font-size: 4em;
+  text-transform: uppercase;
+  font-family: "comic sans ms", Times, serif;
+  text-align: center;
+}
+.ord_user a{
+  text-decoration: none;
+  color: #000;
+  border: 1px solid;
+  font-size: 2em;
+  font-family: "comic sans ms";
+  padding: 15px;
+  border-radius: 50px;
+  background-color: rgb(236, 236, 183);
+}
+.ord_user{
+  margin: 45px;
+  text-align: center;
+}
+.user_user{
+  text-align: center;
+
+}
+.user_user a {
+  text-decoration: none;
+  color: #000;
+  border: 1px solid;
+  font-size: 2em;
+  font-family: "comic sans ms";
+  padding: 15px;
+  border-radius: 50px;
+  background-color: rgb(236, 236, 183);
+}
+.but_retour{
+  position: absolute;
+  margin-top: 35%;
+  height: 6vh;
+  width: 10%;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.but_retour:active{
+  background: linear-gradient(145deg, #000000FA, rgba(0, 0, 0, 0.76), rgba(104, 110, 98, 0.86));
+}
+.but_retour:hover{
+  background: linear-gradient(145deg, #000000FA, rgba(0, 0, 0, 0.76), rgba(104, 110, 98, 0.86));
+}
+.but_retour a {
+  text-decoration: none;
+  color: black;
+  user-select: none;
+}
+.but_retour a:hover{
+  color: white;
+}

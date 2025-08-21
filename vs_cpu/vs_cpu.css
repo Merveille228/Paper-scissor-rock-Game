@@ -1,0 +1,147 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    user-select: none;
+}
+body{
+    width: 100%;
+    height: 90vh;
+    background-color: beige;
+    font-family: "comic sans ms";
+}
+.carte_pierre, .carte_papier, .carte_ciseau{
+    border: 1px solid;
+    width: 150px;
+    margin-left: 40px;
+    text-align: center;
+    border-radius: 20px;
+    cursor: pointer;
+    user-select: none;
+    background: linear-gradient(144deg, rgb(225, 225, 187), rgb(165, 165, 96));
+}
+
+.button_jeu{
+    font-size: 7em; 
+    margin: 20px;
+    margin-left: 0px;
+}
+.txtppc{
+    text-align: center;
+    margin-top: 40px;
+    padding-left: 15%;
+}
+.txtppc_p{
+    border: 1px solid;
+    border-radius: 20px;
+    height: 5vh;
+    width: 80px;
+    margin-left: 45px;
+    padding-top: 10px;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 3px 2px rgb(70, 69, 69);
+}
+.txtppc_p:active{
+    transform: translateY(3px);
+    transition: transform 0.2s;
+    box-shadow: none;
+    background-color: rgb(175, 175, 106);
+}
+.section2{
+    margin-top: 70px;
+    display: flex;
+    height: 50vh;
+    justify-content: center;
+    align-items: center;
+}
+.return{
+    font-size: 2em;
+    cursor: pointer;
+    margin: 10px;
+}
+.home{
+    font-size: 2em;
+    cursor: pointer;
+    margin: 10px;
+}
+.return a{
+    text-decoration: none;
+}
+.home a{
+    text-decoration: none;
+}
+.h_r{
+    display: flex;
+    margin-top: 5px;
+}
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+.user{
+    text-align: center;
+    font-size: 40px;
+    margin: 15px;
+}
+
+.cpu{
+    text-align: center;
+    font-size: 40px;
+    margin: 15px;
+}
+.cartes{
+    background-color: brown;
+}
+.up{
+    transform: translateY(-20px);
+    transition: transform 1s;
+}
+.down{
+    transform: translateY(0px);
+    transition: transform 0.5s;
+}
+aside{
+    position: absolute;
+    padding: 10px;
+    width: 15%;
+    padding-bottom: 20px;
+    text-align: center;
+}
+aside div{
+    margin-top: -60px;
+}
+aside li{
+    list-style: none;
+}
+/*ceci est le texte qui contient le resultat*/
+.result{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    width: 40%;
+}
+/*pour les curieux ceci est ma police personnalisée*/
+@font-face {
+    font-family: 'akimPolice';
+    src: url(./dayrom.ttf);
+}
+#result{
+    margin-bottom: 10px;
+    font-family: 'akimPolice';
+    font-size: 30px;
+}
+/*ceci est la couleur que doit prendre le texte en cas de victoire ou d'échec mais je ne l'est pas fini */
+.colorText{
+    color: red;
+}
+.colorText2{
+    color: green;
+}
+.section_result{
+    height: 5vh;
+}
+.section1{
+    margin-bottom: 5;
+}

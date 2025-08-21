@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="vs_cpu.css">
+  <link rel="shortcut icon" href="../rock-paper-scissors.png" type="image/x-icon">
+  <title>vs_cpu</title>
+</head>
+
+<body>
+  <div class="h_r">
+    <div class="home">
+      <a href="../accueil/acceuil.html"><p>🏠</p></a>
+    </div>
+    <div class="return">
+      <a href="../phase_jeu/phase_jeu.html"><p>◀️</p></a>
+    </div>
+  </div>
+  <section class="section1">
+    <div class="score">
+      <div class="user">
+        Vous <br>
+        <span id="scoreUser">0</span>
+      </div>
+      <div class="cpu">
+        CPU <br>
+        <span id="scoreCPU">0</span>
+      </div>
+    </div>
+    <section class="section_result">
+      <center><div class="result"><p id="resultText"></p>
+        <p id="resultText2"></p></div></center>
+        <center><div id="result"></div></center>
+    </section>
+  </section>
+  <aside>
+    <div>
+      <h3>Le jeu a commencé</h3><br>
+      <p>vous choisirai une des trois cartes, votre adversaire(l'ordinateur) fera de même</p>
+      <p>le resultat obtenu sera afficher </p>
+      <h2>REGLES</h2><br>
+      <ol>
+        <li> 1 - La pierre bat le ciseau</li>
+        <li> 2 - Le ciseau bat le papier</li>
+        <li> 3 - Le papier bat la pierre </li>
+      </ol>
+    </div>
+  </aside>
+  
+  <section class="section2">
+      <section>
+        <div class="carte_pierre" id="carte_pierre">
+          <p class="button_jeu">✊</p>
+        </div>
+        <div class="txtppc">
+          <p class="txtppc_p"   id="pierre" onclick="play('pierre')" onmouseenter="upcard('carte_pierre')" >Pierre</p>
+        </div>
+      </section>
+      <section>
+        <div class="carte_papier" id="carte_papier">
+          <p class="button_jeu">🖐️</p>
+        </div>
+        <div class="txtppc">
+          <p class="txtppc_p" id="papier" onclick="play('papier')" onmouseenter="upcard('carte_papier')" >Papier</p>
+        </div>
+      </section>
+      <section>
+        <div class="carte_ciseau" id="carte_ciseau">
+          <p class="button_jeu">✌️</p>
+        </div>
+        <div class="txtppc">
+          <p class="txtppc_p" id="ciseau" onclick="play('ciseau')" onmouseenter="upcard('carte_ciseau')"  >Ciseau</p>
+        </div>
+      </section>
+  </section>
+  
+  <script src="./vs_cpu.js"></script>
+</body>
+
+</html>
